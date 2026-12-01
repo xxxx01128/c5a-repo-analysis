@@ -1,0 +1,26 @@
+刘衡慧_C5A_GitHub 账号信息
+==========================
+
+GitHub 用户名：xxxx01128
+主页链接：https://github.com/xxxx01128
+账号显示名：刘衡慧
+注册时间：2026-09-15
+公开仓库数：6
+
+已有公开项目（可复核）：
+- ai-agent-data-clean-platform  https://github.com/xxxx01128/ai-agent-data-clean-platform
+  （金融风控数据治理平台：Flask + ECharts + 大模型生成清洗代码，最近推送 2026-11-18）
+
+C5A 相关仓库（计划/状态）：
+- 个人仓库 elite20-portfolio：待创建（本地素材已备好，见 personal-repo/elite20-portfolio/）
+  创建后在 README 里指向本目录的 C5A 交付物。
+- neoskills fork：待 fork（本机无登录态，无法代为操作）
+  目标：https://github.com/neolaf2/neoskills → https://github.com/xxxx01128/neoskills
+- 贡献分支（已在本地完成）：docs/zh-cn-readme
+  提交：ff26f6b（新增中文 README）、e65ae39（修复 bank-status 过期路径）
+
+说明：
+1. 本文件只放公开的账号与仓库信息，不含手机号、邮箱等隐私字段。
+2. "待创建 / 待 fork" 是真实状态，不是占位链接——本机没有任何 GitHub 凭据
+   （~/.git-credentials、~/.gitconfig、gh hosts.yml 均不存在），
+   账号级操作需要账号持有者本人登录授权，我没有代为执行。
